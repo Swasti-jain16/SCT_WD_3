@@ -12,12 +12,12 @@ document.addEventListener('DOMContentLoaded' , () =>{
         {
             question: "What is the largest country in the world by land area?",
             choices:["Russia" , "China" , "India" , "Japan"],
-            answer: "Linux",
+            answer: "Russia",
         },
         {
             question: "Who was the first woman to win a Nobel Prize",
             choices:["Kalpana chawala" , "Lata Mangeshkar" , "Shraddha Kapoor" , "Marie Curie"],
-            answer: "Ottawa",
+            answer: "Marie Curie",
         },
         {
             question: 'What will be the output of the following Python code? print("5" + "5")',
